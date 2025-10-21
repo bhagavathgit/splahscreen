@@ -1,0 +1,3 @@
+-dontwarn com.google.mlkit.**
+-keep class com.google.mlkit.** { *; }
+-keep interface com.google.mlkit.** { *; }
